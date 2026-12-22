@@ -1,15 +1,60 @@
-# ARREVIA
+<p align="center">
+  <img src="assets/readme/00-opening.svg" width="100%" alt="Arrevia. The work is finished. The money is still held. A close-out tool for India's government works contractors.">
+</p>
 
-### Financial Recovery Intelligence Infrastructure
+<p align="center">
+  <a href="https://kartikeyajay2006.github.io/Arrevia/reports/arrevia-refined-idea.html"><b>Open the refined idea</b></a>
+  &nbsp;·&nbsp;
+  <a href="reports/02-idea-refinement-research.md">Read the research</a>
+  &nbsp;·&nbsp;
+  <a href="reports/01-idea-review-and-v0-plan.md">The v0 plan</a>
+</p>
 
-**Unlock Capital · Recover Revenue · Strengthen Cash Flow**
+<br>
 
----
+A contractor builds a road for the government. The road is finished, inspected and in use. Part of the money for it is not paid. It is held back on purpose, as a safety net, and it is meant to come back on a date the contract already names.
 
-**Project Status:** Early Development  
-**Category:** FinTech · GovTech · Enterprise Intelligence  
-**Market:** Government Procurement & Contract Management  
-**Platform:** Web SaaS
+Very often it doesn't, because one paper is still waiting for a signature and nobody is watching it. This is the story of one ₹2 crore job, in four scenes.
+
+<br>
+
+<p align="center">
+  <img src="assets/readme/01-money-held.svg" width="100%" alt="Scene 1. One 2 crore rupee job, 15 lakh rupees held after it ends. The guarantee comes back in the first months. The 5 lakh rupee deposit falls due at month 12 but stays held until month 30, when the final bill is finally passed.">
+</p>
+
+**The day the work ends, ₹15 lakh is still with the department.** That is a 5% performance guarantee (₹10 lakh) and a 2.5% security deposit (₹5 lakh), under CPWD's GCC 2023 rules. The guarantee comes back with the completion certificates. The deposit comes back on the *later* of two dates: 12 months after completion, or the day the final bill is passed.
+
+<sub>The certificate months are assumed, for illustration.</sub>
+
+<br>
+
+<p align="center">
+  <img src="assets/readme/02-the-chain.svg" width="100%" alt="Scene 2. Everything waits on one paper. Work completed 10 March 2023, final bill submitted 2 June 2023, defect period ended 10 March 2024. The final bill is not passed after 3 years 6 months, so the 5 lakh rupee deposit is still held.">
+</p>
+
+**Close-out is a chain, and it stops at its weakest link.** Here the work, the final bill and the defect period are all done on time. The final bill has still not been passed, so the deposit cannot move. The contractor isn't missing a payment; they're missing a signature on a file, and after the site team leaves nobody's job is to chase it.
+
+<br>
+
+<p align="center">
+  <img src="assets/readme/03-the-scale.svg" width="100%" alt="Scene 3. Government buyers: one case in eight, a third of the money. 18,938 crore rupees claimed against government buyers on MSME Samadhaan, 34.3% of the money from 12.8% of the cases.">
+</p>
+
+**It is not one contractor.** On the government's own delayed-payment portal, government buyers are one case in eight and a third of all the money claimed. Their average claim is more than three times a private buyer's, and in most of those cases the buyer never replied. A complaint is a last resort, not a way to get paid.
+
+<br>
+
+<p align="center">
+  <img src="assets/readme/04-one-row.svg" width="100%" alt="Scene 4. One row per contract, and the one paper in the way. Sample contract: 5 lakh rupees blocked because the final bill is not passed, a 2 lakh rupee guarantee to discharge, and a release request ready to sign.">
+</p>
+
+**This is Arrevia.** It reads a contractor's work orders, bills and guarantee papers and applies the buyer's own release rules (CPWD, Railways, NHAI and state templates). For every finished contract it shows what is still held, the date it falls due, and the one document or signature in the way. Then it drafts the request that unblocks it, citing the clause, on the contractor's own letterhead.
+
+<br>
+
+<p align="center">
+  <img src="assets/readme/05-credits.svg" width="100%" alt="Flat fees for the paperwork. Never a share of what a department releases. Credits: the rules, data and laws read for the research.">
+</p>
 
 ---
 
@@ -26,6 +71,22 @@
 All reports are indexed in [reports/](reports/README.md). The research notes behind Report 02 are in [research_notes/02-idea-refinement](research_notes/02-idea-refinement/).
 
 ---
+
+<details>
+<summary><b>The original concept document</b> (20 December 2026, before the research). Kept as it was written; where it differs, the research above is the current plan.</summary>
+
+<br>
+
+# ARREVIA
+
+### Financial Recovery Intelligence Infrastructure
+
+**Unlock Capital · Recover Revenue · Strengthen Cash Flow**
+
+**Project Status:** Early Development  
+**Category:** FinTech · GovTech · Enterprise Intelligence  
+**Market:** Government Procurement & Contract Management  
+**Platform:** Web SaaS
 
 ## 01. Overview
 
@@ -445,10 +506,8 @@ The ultimate objective is to create an ecosystem in which businesses can underst
 
 **Every contract understood. Every obligation tracked. Every eligible financial opportunity identified.**
 
+</details>
+
 ---
 
-### ARREVIA
-
-**Financial Recovery. Reimagined.**
-
-Proprietary Project · Under Development
+<p align="center"><sub><b>ARREVIA</b> · Financial Recovery. Reimagined. · Proprietary Project · Under Development</sub></p>
