@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arrevia refined idea</title>
-<meta name="claude:search" content="A research report that refines a startup idea for Indian government works contractors: tracking and closing out security deposits, retention and bank guarantees on finished contracts. It opens with a chart of money held after completion, then sets out the release rules, the size of the problem, competitors, legal pricing, digitization risks and a refined first product. Styled like an audit report with a single yellow highlight, with sources for every figure.">
+<meta name="claude:search" content="A research report that refines a startup idea for Indian government works contractors: tracking and closing out security deposits, retention and bank guarantees on finished contracts. It opens with a chart of money held after completion and an illustrated plain-words story of how the money gets stuck, then sets out the release rules, the size of the problem, competitors, legal pricing, digitization risks and a refined first product. Styled like an audit report with a single yellow highlight, with sources for every figure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -170,6 +170,30 @@ ol.q li span{font-size:14px;color:var(--slate)}
 .dec b{display:block;font-size:17px;margin-bottom:6px}
 @media(max-width:760px){.dec{grid-template-columns:minmax(0,1fr)}.dec>div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule)}}
 footer{font-size:14px;color:var(--slate)}
+.short{font-size:clamp(17px,1.5vw,19px);line-height:1.5;max-width:64ch;margin:-4px 0 24px;padding-left:14px;border-left:4px solid var(--yel)}
+.short b{font-weight:800}
+.story{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:8px 0 0;padding:0;position:relative}
+.story li{list-style:none;padding:0 18px 0 0;position:relative}
+.story ol{display:contents}
+.story .ic{width:76px;height:76px;display:block;margin-bottom:12px;color:var(--ink)}
+.story .ln{position:absolute;top:38px;left:86px;right:12px;border-top:2px dashed var(--soft)}
+.story li:last-child .ln{display:none}
+.story h3{font-size:18px;margin-bottom:6px}
+.story p{font-size:15px;margin-bottom:8px}
+.story .rule{font-size:13px;color:var(--slate);border:0;padding:0}
+@media(max-width:980px){.story{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}.story .ln{display:none}}
+@media(max-width:520px){.story{grid-template-columns:minmax(0,1fr)}.story li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 16px}.story .ic{grid-row:span 3}}
+.punch{margin-top:36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center;border-top:3px solid var(--ink);padding-top:22px}
+.punch p{font-size:clamp(22px,2.6vw,32px);font-weight:800;line-height:1.2;max-width:34ch;margin:0;letter-spacing:-.01em}
+.punch p span{background:var(--yel);color:var(--on-yel);padding:0 6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+@media(max-width:760px){.punch{grid-template-columns:minmax(0,1fr)}}
+.gloss{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;margin-top:10px}
+.gloss div{border-top:1px solid var(--rule);padding:14px 0}
+.gloss b{display:block;font-size:16px;margin-bottom:4px}
+.gloss span{font-size:14px;color:var(--slate);line-height:1.5;display:block}
+@media(max-width:980px){.gloss{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gloss{grid-template-columns:minmax(0,1fr)}}
+.ic .y{fill:var(--yel)}.ic .k{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.ic .f{fill:var(--bg);stroke:currentColor;stroke-width:2.5;stroke-linejoin:round}.ic text{font:800 15px Manrope,system-ui,sans-serif;fill:currentColor}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--slate);font-weight:600}.stack td:empty{display:none}}
 </style>
@@ -202,13 +226,50 @@ footer{font-size:14px;color:var(--slate)}
 
 <nav class="toc band" style="padding-block:0" aria-label="Sections">
 <div class="wrap scroll">
-  <a href="#idea">The refined idea</a><a href="#changed">What changed</a><a href="#rules">Release rules</a><a href="#levers">Four levers</a><a href="#size">Size</a><a href="#act">Where Arrevia acts</a><a href="#competition">Competition</a><a href="#customer">First customer</a><a href="#pricing">Pricing</a><a href="#digital">Digitization</a><a href="#risks">Risks</a><a href="#v0">The v0</a><a href="#questions">Questions</a><a href="#sources">Sources</a>
+  <a href="#plain">In plain words</a><a href="#idea">The refined idea</a><a href="#changed">What changed</a><a href="#rules">Release rules</a><a href="#levers">Four levers</a><a href="#size">Size</a><a href="#act">Where Arrevia acts</a><a href="#competition">Competition</a><a href="#customer">First customer</a><a href="#pricing">Pricing</a><a href="#digital">Digitization</a><a href="#risks">Risks</a><a href="#v0">The v0</a><a href="#questions">Questions</a><a href="#sources">Sources</a>
 </div>
 </nav>
+
+<section id="plain" class="band" style="background:var(--panel)">
+<div class="wrap">
+  <h2>The problem in plain words</h2>
+  <p class="short">When a contractor builds something for the government, <b>part of their money is held back as a safety net</b>. It is supposed to come back at the end. Often it does not, because <b>one paper is still pending</b> and nobody is watching it.</p>
+  <ol class="story">
+    <li><span class="ln"></span>
+      <svg class="ic" viewBox="0 0 76 76" aria-hidden="true"><rect class="f" x="14" y="8" width="40" height="54" rx="3"/><path class="k" d="M22 20h24M22 28h24M22 36h14"/><circle class="y" cx="50" cy="52" r="14"/><circle class="k" cx="50" cy="52" r="14"/><path class="k" d="M44 52l4 4 8-9"/></svg>
+      <h3>Win the job</h3><p>The contractor gives a <b>bank guarantee</b>: a bank's promise that the work will be done.</p><p class="rule">CPWD: 5% of the contract value.</p></li>
+    <li><span class="ln"></span>
+      <svg class="ic" viewBox="0 0 76 76" aria-hidden="true"><path class="f" d="M16 8h34l10 10v50H16z"/><path class="k" d="M50 8v10h10"/><text x="24" y="38">₹</text><path class="k" d="M36 32h16M24 48h28"/><rect class="y" x="40" y="54" width="26" height="16" rx="2"/><text x="42" y="67" style="font-size:12px">2.5%</text></svg>
+      <h3>Get paid in parts</h3><p>From <b>every bill</b>, a little is kept back as a <b>security deposit</b>.</p><p class="rule">CPWD: 2.5% of each bill.</p></li>
+    <li><span class="ln"></span>
+      <svg class="ic" viewBox="0 0 76 76" aria-hidden="true"><rect class="f" x="8" y="12" width="52" height="38" rx="3"/><path class="k" d="M16 24h28M16 32h20"/><circle class="y" cx="52" cy="50" r="11"/><circle class="k" cx="52" cy="50" r="11"/><path class="k" d="M46 60l-3 12 9-5 9 5-3-12"/></svg>
+      <h3>Finish the work</h3><p>Officers sign <b>completion certificates</b>. The bank guarantee should now come back.</p><p class="rule">80% at provisional, the rest at final completion.</p></li>
+    <li><span class="ln"></span>
+      <svg class="ic" viewBox="0 0 76 76" aria-hidden="true"><rect class="f" x="10" y="14" width="56" height="52" rx="4"/><path class="k" d="M10 28h56M24 8v12M52 8v12"/><rect class="y" x="24" y="36" width="28" height="22" rx="2"/><text x="29" y="53" style="font-size:16px">12</text></svg>
+      <h3>Wait out the repair period</h3><p>For months after, the contractor must fix any defects for free. This is the <b>defect liability period</b>.</p><p class="rule">CPWD: usually 12 months. NHAI roads: 4 years.</p></li>
+    <li><span class="ln"></span>
+      <svg class="ic" viewBox="0 0 76 76" aria-hidden="true"><circle class="y" cx="40" cy="40" r="22"/><circle class="k" cx="40" cy="40" r="22"/><text x="33" y="46" style="font-size:18px">₹</text><path class="k" d="M10 30a30 30 0 0 1 14-18M10 30l-2-9M10 30l9-1"/></svg>
+      <h3>Get the deposit back</h3><p>Only when the repair period is over <b>and</b> the final bill is passed. <b>Both</b> must happen.</p><p class="rule">Whichever date comes later.</p></li>
+  </ol>
+  <div class="punch"><p>If the final bill is stuck, <span>the deposit is stuck too</span>, often for years. Arrevia watches every step and prepares the missing paper.</p></div>
+  <h3 style="margin-top:44px">Words used on this page</h3>
+  <div class="gloss">
+    <div><b>Bank guarantee (PG, BG)</b><span>A bank's written promise to pay the government if the contractor fails. The bank charges a fee every year it stays open.</span></div>
+    <div><b>Security deposit, retention</b><span>Money cut from each bill and held until the work proves sound.</span></div>
+    <div><b>EMD</b><span>Earnest money deposit: a small deposit paid with a bid. Small firms are mostly exempt.</span></div>
+    <div><b>Defect liability period</b><span>The repair period after completion, when the contractor must fix defects.</span></div>
+    <div><b>Final bill</b><span>The last bill that closes the contract's accounts. Claims left out of it are lost.</span></div>
+    <div><b>Close-out</b><span>Getting every certificate, the final bill, the deposit and the guarantee fully settled.</span></div>
+    <div><b>CPWD, GCC 2023</b><span>Central Public Works Department and its 2023 contract rules, the most common central template.</span></div>
+    <div><b>MSME Samadhaan, ODR</b><span>Government portals where small suppliers file complaints about late payment.</span></div>
+  </div>
+</div>
+</section>
 
 <section id="idea" class="band">
 <div class="wrap">
   <h2>Arrevia becomes a close-out tool for works contractors</h2>
+  <p class="short">In short: <b>help contractors get back the money held on finished government jobs</b>, by getting the paperwork right and on time.</p>
   <p class="pos">Arrevia reads a contractor's work orders, bills and guarantee papers and applies the buyer's own release rules (CPWD, Railways, NHAI and state templates). For every finished contract it shows <b>what is still held, the date it falls due, and the one document or signature in the way</b>. Then it prepares the release request, citing the clause, on the contractor's own letterhead. It charges flat fees, never a cut of what a department pays.</p>
   <div class="grid3">
     <div class="col"><h3>Customer</h3><span class="big">Class II–IV works contractors</span><p>Mid-size firms (tendering limits of roughly ₹1.3–15 crore) with finished central or state jobs. Each contract holds lakhs of rupees, and nobody owns close-out once the site team moves on.</p><p class="was">Report 01: works contractors in general.</p></div>
@@ -229,6 +290,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="changed" class="band rule">
 <div class="wrap">
   <h2>What the evidence changed from Report 01</h2>
+  <p class="short">In short: <b>same direction, sharper numbers, safer pricing.</b></p>
   <div id="ba"></div>
 </div>
 </section>
@@ -236,8 +298,8 @@ footer{font-size:14px;color:var(--slate)}
 <section id="rules" class="band rule">
 <div class="wrap">
   <h2>The rules are written down, so held money is arithmetic</h2>
-  <p class="lead" style="margin-bottom:22px">Every rupee held back is released by a written rule tied to a date or a certificate. The hard part is knowing which certificate is missing and who must sign it.</p>
-  <div class="tw"><table class="stack">
+  <p class="short">In short: <b>every rupee held has a written rule for when it comes back.</b> The real work is checking dates and papers.</p>
+    <div class="tw"><table class="stack">
     <thead><tr><th>Buyer and template</th><th>Performance guarantee</th><th>Security deposit or retention</th><th>When it comes back</th><th>How solid</th></tr></thead>
     <tbody id="rulesT"></tbody>
   </table></div>
@@ -252,6 +314,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="levers" class="band rule" style="background:var(--panel)">
 <div class="wrap">
   <h2>Four levers contractors rarely use</h2>
+  <p class="short">In short: <b>four ways to free money that most contractors do not know about.</b></p>
   <div class="grid4" id="leversG"></div>
 </div>
 </section>
@@ -259,6 +322,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="size" class="band rule">
 <div class="wrap">
   <h2>The money is large, but the forgotten-deposit pool has never been measured</h2>
+  <p class="short">In short: <b>a lot of money is stuck with government buyers</b>, but nobody has counted the forgotten deposits. The first audits will.</p>
   <div class="grid2" style="margin-top:10px">
     <div>
       <h3>Complaints against government buyers on MSME Samadhaan</h3>
@@ -289,6 +353,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="act" class="band rule">
 <div class="wrap">
   <h2>Where Arrevia can act, and where it cannot</h2>
+  <p class="short">In short: <b>Arrevia fixes paperwork problems, not empty treasuries.</b></p>
   <div class="flow">
     <div class="node" style="max-width:520px"><b>A rupee the contractor is owed</b><span class="muted small">First question: is it acknowledged and due under the contract?</span></div>
     <div class="branch">
@@ -304,6 +369,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="competition" class="band rule">
 <div class="wrap">
   <h2>Nobody owns contract close-out, but a tracker alone is not a moat</h2>
+  <p class="short">In short: <b>nobody in India does this exact job.</b> A reminder app is easy to copy, so the real product is the paperwork that gets money released.</p>
   <div class="tw"><table class="stack">
     <thead><tr><th>Player</th><th>What it does</th><th>Threat or ally</th><th>How solid</th></tr></thead>
     <tbody id="compT"></tbody>
@@ -317,6 +383,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="customer" class="band rule">
 <div class="wrap">
   <h2>The sharpest customer is a mid-size works contractor with finished jobs</h2>
+  <p class="short">In short: <b>start with mid-size building and road contractors</b>: big enough for lakhs to be held, too small to have a claims team.</p>
   <div id="segG">
     <div class="seg head"><span>Segment</span><span>Long-held money</span><span>Tracking today</span><span>Fit</span></div>
   </div>
@@ -327,6 +394,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="pricing" class="band rule">
 <div class="wrap">
   <h2>Price the paperwork, never the release</h2>
+  <p class="short">In short: <b>charge a fixed fee for the paperwork.</b> Never take a cut of what the government pays out, because that can look like paying to influence officials.</p>
   <div class="callout warn">
     <h3>Research findings, not legal advice. An Indian advocate must confirm each point.</h3>
     <ul>
@@ -360,6 +428,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="digital" class="band rule">
 <div class="wrap">
   <h2>Digitization is closing the easy part and leaving the hard part</h2>
+  <p class="short">In short: <b>new government systems help with new contracts.</b> Old contracts and state works contracts still need Arrevia.</p>
   <div class="split">
     <div>
       <h3>Shrinking</h3>
@@ -388,6 +457,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="risks" class="band rule">
 <div class="wrap">
   <h2>Risks that software does not remove</h2>
+  <p class="short">In short: <b>software cannot force an officer to sign</b>, so the request must be easy to approve.</p>
   <div class="tw"><table class="stack">
     <thead><tr><th>Risk</th><th>Why it is real</th><th>How to reduce it</th></tr></thead>
     <tbody id="riskT"></tbody>
@@ -398,6 +468,7 @@ footer{font-size:14px;color:var(--slate)}
 <section id="v0" class="band rule" style="background:var(--panel)">
 <div class="wrap">
   <h2>The refined v0: one finished contract, its whole close-out chain</h2>
+  <p class="short">In short: <b>this is what the first version shows for one contract</b>: what is held, what is blocking it, and the letter that fixes it.</p>
   <p class="lead" style="margin-bottom:22px">The Report 01 flow stays: upload, extract, calculate, report, letter. The language model only reads documents, and plain code does every calculation in exact decimals. What changes is the unit of the report.</p>
   <div class="card">
     <div class="top"><div><b>Work order EE/CD-II/2021/114</b><div class="muted small">Road resurfacing, CPWD Civil Division II · contract value ₹2,00,00,000 · GCC 2023 rule pack</div></div><div class="muted small" style="text-align:right">Sample contract for illustration,<br>not real data</div></div>
@@ -422,8 +493,8 @@ footer{font-size:14px;color:var(--slate)}
 <section id="questions" class="band rule">
 <div class="wrap">
   <h2>Twelve questions for the next contractor conversations</h2>
-  <p class="muted" style="margin-bottom:18px">Ask about past events, not hypotheticals. Each answer changes something specific in the plan.</p>
-  <ol class="q" id="qL"></ol>
+  <p class="short">In short: <b>ask about real past jobs</b>, not "would you use this". The answers decide what gets built.</p>
+    <ol class="q" id="qL"></ol>
   <h3 style="margin-top:40px">How to decide after 10 audits</h3>
   <div class="dec" style="margin-top:12px">
     <div><b>Build</b><span class="muted">3 or more had money past its due date that a document could unlock, and 2 or more agreed to a flat audit or file fee.</span></div>
@@ -686,6 +757,7 @@ const draw=()=>{
   s+=`<path class="ontime" d="${steps2(ontime,X,Y)}"/><path class="late" d="${steps2(late,X,Y)}"/>`;
   const ev=[[1,narrow?'Guarantee back':'Guarantee back: 80%, then 20%','start',0],[12,narrow?'Defect period ends':'Defect period ends: deposit due if final bill is passed','start',1],[30,'Final bill passed','end',0]];
   ev.forEach(e=>{const x=X(e[0]),y=e[3]?m.t-12:m.t-34;s+=`<line class="ev" x1="${x}" x2="${x}" y1="${m.t-4}" y2="${Y(0)}"/><text class="evt" x="${e[2]==='end'?x:x}" y="${y}" text-anchor="${e[2]}">${e[1]}</text>`});
+  s+=narrow?'':`<text class="axt" x="${X(12)+8}" y="${Y(0)-8}">dashed: final bill passed on time</text>`;
   [[1,7],[3,5],[12,0],[30,0]].forEach(p=>{s+=`<circle class="dot" cx="${X(p[0])}" cy="${Y(p[1])}" r="3.5"/>`});
   svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
   svg.innerHTML=s;
