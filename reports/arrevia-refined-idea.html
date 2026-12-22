@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrevia refined idea</title>
+<meta name="claude:search" content="A research report that refines a startup idea for Indian government works contractors: tracking and closing out security deposits, retention and bank guarantees on finished contracts. It opens with a chart of money held after completion, then sets out the release rules, the size of the problem, competitors, legal pricing, digitization risks and a refined first product. Styled like an audit report with a single yellow highlight, with sources for every figure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#56616c,#9ba7b3);
+--rule:light-dark(#dfe4e9,#283039);--panel:light-dark(#f3f5f7,#171d23);--soft:light-dark(#c9d1d9,#3a4550);
+--yel:#ffd84a;--on-yel:#101418}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--soft);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.rule{border-top:1px solid var(--rule)}
+.thick{border-top:3px solid var(--ink)}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0;letter-spacing:-.015em}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,38px);max-width:26ch;margin-bottom:14px}
+h3{font-size:19px;line-height:1.25;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:clamp(17px,1.6vw,20px);line-height:1.5;max-width:60ch}
+.muted{color:var(--slate)}
+.small{font-size:14px}
+.mast{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;font-size:14px;color:var(--slate);padding-bottom:14px}
+.mast b{color:var(--ink);font-weight:700}
+figure{margin:0}
+#chartbox{position:relative}
+svg#chart{display:block;width:100%;height:clamp(280px,34vw,380px)}
+svg text{font-family:Manrope,system-ui,sans-serif}
+.ax{stroke:var(--rule);stroke-width:1}
+.axt{fill:var(--slate);font-size:13px}
+.late{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.ontime{fill:none;stroke:var(--slate);stroke-width:2;stroke-dasharray:6 5}
+.gap{fill:var(--yel)}
+.ev{stroke:var(--soft);stroke-width:1;stroke-dasharray:2 4}
+.evt{fill:var(--ink);font-size:13px;font-weight:600}
+.gapt{fill:var(--on-yel);font-size:14px;font-weight:700}
+.dot{fill:var(--ink)}
+figcaption{font-size:14px;color:var(--slate);margin-top:10px;max-width:90ch}
+.hero-text{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-top:28px}
+@media(max-width:820px){.hero-text{grid-template-columns:minmax(0,1fr)}}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:32px;border-top:3px solid var(--ink)}
+.figs div{padding:16px 18px 6px 0;border-right:1px solid var(--rule);margin-right:18px}
+.figs div:last-child{border-right:0;margin-right:0}
+.figs strong{display:block;font-size:clamp(26px,3vw,38px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.figs span{display:block;font-size:14px;color:var(--slate);margin-top:6px}
+.figs .hl strong{background:var(--yel);color:var(--on-yel);display:inline-block;padding:2px 8px;margin-left:-8px}
+@media(max-width:820px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border-right:0;margin-right:0}.figs div:nth-child(n+3){border-top:1px solid var(--rule)}}
+nav.toc{position:relative;background:var(--bg);border-block:1px solid var(--rule);z-index:5}
+@media(min-width:900px){nav.toc{position:sticky;top:0}}
+.scroll{overflow-x:auto;display:flex;gap:4px;padding:6px 0;scrollbar-width:thin}
+.scroll a{flex:none;font-size:14px;font-weight:600;padding:12px 12px;text-decoration:none;color:var(--slate);border-radius:4px;min-height:44px;display:flex;align-items:center}
+.scroll a:hover{color:var(--ink);background:var(--panel)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 28px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.grid4{grid-template-columns:minmax(0,1fr)}}
+.col{border-top:3px solid var(--ink);padding-top:14px}
+.col .was{font-size:14px;color:var(--slate);margin-top:10px;border-top:1px solid var(--rule);padding-top:10px}
+.big{font-size:clamp(28px,3.2vw,40px);font-weight:800;line-height:1.05;letter-spacing:-.02em;display:block;margin:4px 0 8px}
+.pos{font-size:clamp(19px,2vw,24px);line-height:1.45;font-weight:500;max-width:62ch;margin:0 0 28px}
+.pos b{font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:14px;color:var(--slate);font-weight:600;padding:10px 14px 10px 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:12px 14px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td:first-child{font-weight:700}
+.conf{font-size:13px;color:var(--slate);white-space:nowrap}
+.conf.u{color:var(--ink);font-weight:700}
+.tw{overflow-x:auto}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--rule)}
+.ba>div{padding:14px 18px 14px 0}
+.ba .now{border-left:1px solid var(--rule);padding-left:18px}
+.ba h4{margin:0 0 4px;font-size:13px;color:var(--slate);font-weight:600}
+.ba .tag{font-weight:800;font-size:14px}
+@media(max-width:640px){.ba{grid-template-columns:minmax(0,1fr)}.ba .now{border-left:0;padding-left:0;padding-top:0}}
+.bars{display:grid;gap:14px}
+.bar{display:grid;grid-template-columns:minmax(120px,15em) minmax(0,1fr);gap:6px 16px;align-items:center}
+.bar .lab{font-size:15px;font-weight:600;line-height:1.3}
+.bar .lab small{display:block;font-weight:500;color:var(--slate);font-size:13px}
+.track{position:relative;height:30px}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--soft)}
+.fill.p{background:var(--ink)}
+.fill.y{background:var(--yel)}
+.track .v{position:absolute;top:50%;transform:translateY(-50%);font-size:13px;font-weight:700;white-space:nowrap;padding-left:8px}
+@media(max-width:560px){.bar{grid-template-columns:minmax(0,1fr)}}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--slate);margin:4px 0 14px}
+.key i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px}
+.note{font-size:14px;color:var(--slate);border-left:3px solid var(--soft);padding:2px 0 2px 12px;margin:14px 0 0;max-width:80ch}
+.callout{background:var(--panel);padding:20px 22px;border-top:3px solid var(--ink)}
+.callout.warn{border-top-color:var(--yel)}
+.callout ul{margin:8px 0 0;padding-left:20px}
+.callout li{margin-bottom:8px;max-width:80ch}
+.flow{display:grid;gap:14px}
+.node{border:1px solid var(--rule);padding:14px 16px;background:var(--bg)}
+.node.core{background:var(--yel);color:var(--on-yel);border-color:var(--yel)}
+.node.core .muted{color:#3b3b2e}
+.node b{display:block;font-size:16px}
+.branch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.branch{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.branch{grid-template-columns:minmax(0,1fr)}}
+.arrow{font-size:14px;color:var(--slate);font-weight:600;margin-bottom:6px}
+.seg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) 120px;gap:8px 18px;align-items:center;padding:14px 0;border-top:1px solid var(--rule)}
+.seg.head{font-size:13px;color:var(--slate);font-weight:600;border-top:2px solid var(--ink);padding:10px 0}
+.seg .name{font-weight:700}
+.meter{height:10px;background:var(--panel);position:relative}
+.meter i{position:absolute;inset:0 auto 0 0;background:var(--ink)}
+.meter.best i{background:var(--yel)}
+.fitl{font-size:13px;font-weight:700;margin-top:4px}
+@media(max-width:760px){.seg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.seg.head{display:none}.seg .name{grid-column:1/-1}}
+.risk{display:flex;gap:4px;align-items:center}
+.risk i{width:22px;height:10px;background:var(--panel)}
+.risk i.on{background:var(--ink)}
+.risk.hi i.on{background:var(--ink)}
+.risk span{font-size:13px;font-weight:700;margin-left:6px}
+.card{border:1px solid var(--rule);background:var(--bg);box-shadow:0 1px 0 var(--rule),0 18px 40px -28px rgba(16,20,24,.45)}
+.card .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px;padding:16px 18px;border-bottom:1px solid var(--rule)}
+.card .top b{font-size:17px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:22px minmax(0,1.4fr) minmax(0,1fr) minmax(0,1.3fr);gap:6px 14px;padding:11px 18px;border-bottom:1px solid var(--rule);font-size:15px;align-items:start}
+.steps li:last-child{border-bottom:0}
+.mk{width:14px;height:14px;margin-top:4px;border:2px solid var(--ink)}
+.mk.d{background:var(--ink)}
+.mk.b{background:var(--yel);border-color:var(--ink)}
+.steps .s{font-weight:700}
+.steps .x{color:var(--slate);font-size:14px}
+.steps .blk{font-weight:700}
+@media(max-width:700px){.steps li{grid-template-columns:22px minmax(0,1fr)}.steps li>*:nth-child(n+3){grid-column:2}}
+.buckets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.buckets div{padding:14px 18px;border-right:1px solid var(--rule)}
+.buckets div:last-child{border-right:0}
+.buckets strong{display:block;font-size:22px;font-weight:800}
+.buckets span{font-size:13px;color:var(--slate)}
+.buckets .hot{background:var(--yel);color:var(--on-yel)}
+.buckets .hot span{color:#3b3b2e}
+@media(max-width:640px){.buckets{grid-template-columns:repeat(2,minmax(0,1fr))}.buckets div:nth-child(2){border-right:0}}
+.next{padding:14px 18px;background:var(--panel);font-size:15px}
+ol.q{margin:0;padding:0;list-style:none;counter-reset:q;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+ol.q li{counter-increment:q;padding:14px 0 14px 44px;border-top:1px solid var(--rule);position:relative}
+ol.q li::before{content:counter(q);position:absolute;left:0;top:12px;font-weight:800;font-size:22px;line-height:1}
+ol.q li b{display:block;margin-bottom:4px;line-height:1.35}
+ol.q li span{font-size:14px;color:var(--slate)}
+@media(max-width:820px){ol.q{grid-template-columns:minmax(0,1fr)}}
+.lever strong{font-size:clamp(26px,2.8vw,34px);font-weight:800;line-height:1.05;display:block;margin:6px 0 8px;letter-spacing:-.02em}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.split>div{padding:20px 24px 20px 0}
+.split>div+div{border-left:1px solid var(--rule);padding-left:24px}
+.split ul{margin:8px 0 0;padding-left:20px}
+.split li{margin-bottom:6px}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.split>div+div{border-left:0;padding-left:0;border-top:1px solid var(--rule)}}
+.src{columns:2 320px;column-gap:48px;font-size:14px}
+.src h3{font-size:15px;margin:18px 0 6px;break-after:avoid}
+.src ul{margin:0;padding-left:18px}
+.src li{margin-bottom:5px;break-inside:avoid}
+.dec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:3px solid var(--ink)}
+.dec>div{padding:16px 18px 16px 0;border-right:1px solid var(--rule);margin-right:18px}
+.dec>div:last-child{border-right:0;margin-right:0}
+.dec b{display:block;font-size:17px;margin-bottom:6px}
+@media(max-width:760px){.dec{grid-template-columns:minmax(0,1fr)}.dec>div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule)}}
+footer{font-size:14px;color:var(--slate)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--slate);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band" style="padding-bottom:28px">
+<div class="wrap">
+  <div class="mast"><span><b>Arrevia</b> · Report 02, the refined idea</span><span>22 December 2026 · builds on Report 01</span></div>
+  <div class="thick"></div>
+  <figure id="chartbox" style="margin-top:18px">
+    <svg id="chart" role="img" aria-label="Money held on a 2 crore rupee CPWD job after completion. 15 lakh at completion, 7 lakh after the provisional completion certificate, 5 lakh after the completion certificate. If the final bill is passed on time the 5 lakh deposit comes back at month 12. If the final bill is passed at month 30, the deposit stays held 18 months longer."></svg>
+    <figcaption>Money held on one ₹2 crore CPWD job after completion, under GCC 2023 rules: a 5% performance guarantee (₹10 lakh) and a 2.5% security deposit (₹5 lakh). The certificate months are assumed, for illustration. The deposit comes back on the <b>later</b> of two dates: 12 months after completion, or when the final bill is passed.</figcaption>
+  </figure>
+  <div class="hero-text">
+    <h1>The deposit comes back when the final bill is passed, not when the defect period ends</h1>
+    <div>
+      <p class="lead">So Arrevia should not hunt for "hidden" money. It should <b>close out every finished government works contract</b>: track the chain of certificates and dates, name the one document that is missing, and prepare the release request for the contractor to sign.</p>
+    </div>
+  </div>
+  <div class="figs">
+    <div class="hl"><strong>₹18,938 cr</strong><span>claimed by small suppliers against government buyers on MSME Samadhaan: 34.3% of the money, from 12.8% of the cases</span></div>
+    <div><strong>~26,400</strong><span>government-side cases where the buyer never replied, against about 2,100 where it did</span></div>
+    <div><strong>₹58 lakh</strong><span>average claim against a government buyer, against about ₹16 lakh against a private one</span></div>
+    <div><strong>₹14,750</strong><span>a year to keep a ₹5 lakh guarantee alive (2.5% commission plus 18% GST) after the job is done</span></div>
+  </div>
+</div>
+</header>
+
+<nav class="toc band" style="padding-block:0" aria-label="Sections">
+<div class="wrap scroll">
+  <a href="#idea">The refined idea</a><a href="#changed">What changed</a><a href="#rules">Release rules</a><a href="#levers">Four levers</a><a href="#size">Size</a><a href="#act">Where Arrevia acts</a><a href="#competition">Competition</a><a href="#customer">First customer</a><a href="#pricing">Pricing</a><a href="#digital">Digitization</a><a href="#risks">Risks</a><a href="#v0">The v0</a><a href="#questions">Questions</a><a href="#sources">Sources</a>
+</div>
+</nav>
+
+<section id="idea" class="band">
+<div class="wrap">
+  <h2>Arrevia becomes a close-out tool for works contractors</h2>
+  <p class="pos">Arrevia reads a contractor's work orders, bills and guarantee papers and applies the buyer's own release rules (CPWD, Railways, NHAI and state templates). For every finished contract it shows <b>what is still held, the date it falls due, and the one document or signature in the way</b>. Then it prepares the release request, citing the clause, on the contractor's own letterhead. It charges flat fees, never a cut of what a department pays.</p>
+  <div class="grid3">
+    <div class="col"><h3>Customer</h3><span class="big">Class II–IV works contractors</span><p>Mid-size firms (tendering limits of roughly ₹1.3–15 crore) with finished central or state jobs. Each contract holds lakhs of rupees, and nobody owns close-out once the site team moves on.</p><p class="was">Report 01: works contractors in general.</p></div>
+    <div class="col"><h3>Product</h3><span class="big">One row per contract</span><p>The full close-out chain: certificates, final bill, defect period, deposit, guarantee. Totals split into due now, due later, blocked by a missing document, and blocked by the treasury.</p><p class="was">Report 01: one row per held item.</p></div>
+    <div class="col"><h3>Price</h3><span class="big">Flat fees for paperwork</span><p>A flat close-out audit, then a flat fee per release file. No share of money a department releases: that structure sits close to the "liaison" offence in the Prevention of Corruption Act.</p><p class="was">Report 01: a share of money released. Withdrawn.</p></div>
+  </div>
+  <div class="callout" style="margin-top:32px">
+    <h3>What to do next</h3>
+    <ul>
+      <li><b>Run close-out audits on 10 contractors' finished jobs</b> by hand. They are the first real measurement anywhere of how much deposit and guarantee money is held past its due date.</li>
+      <li><b>Get an Indian advocate's written view on the pricing</b> before the first paid deal (Prevention of Corruption Act s.7A, Advocates Act ss.29 and 33).</li>
+      <li><b>Build only the CPWD and NHAI rule packs first</b>, because they are verified. Mark Railways and state rules "check the contract".</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<section id="changed" class="band rule">
+<div class="wrap">
+  <h2>What the evidence changed from Report 01</h2>
+  <div id="ba"></div>
+</div>
+</section>
+
+<section id="rules" class="band rule">
+<div class="wrap">
+  <h2>The rules are written down, so held money is arithmetic</h2>
+  <p class="lead" style="margin-bottom:22px">Every rupee held back is released by a written rule tied to a date or a certificate. The hard part is knowing which certificate is missing and who must sign it.</p>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>Buyer and template</th><th>Performance guarantee</th><th>Security deposit or retention</th><th>When it comes back</th><th>How solid</th></tr></thead>
+    <tbody id="rulesT"></tbody>
+  </table></div>
+  <div class="grid3" style="margin-top:32px">
+    <div class="col"><h3>Combined holding is 3–10%</h3><p>For central works, performance security plus deposit or retention runs 3% to 10% combined (DoE memo, 29 Dec 2023): about <b>7.5% on a CPWD job</b> and about <b>10% on a Railways job</b>. Retention alone is 2.5–5%, not the 5–10% Report 01 used.</p></div>
+    <div class="col"><h3>MSEs still pay guarantees</h3><p>Micro and small firms are exempt from bid security (EMD) under GFR 2017, but <b>not from performance security</b>. The EMD problem is shrinking. The guarantee and deposit problem is not.</p></div>
+    <div class="col"><h3>"No claims after the final bill"</h3><p>Under CPWD GCC 2023 the contractor submits the final bill within 3 months of completion, and anything left out is waived. The department must pay within 3 months of receiving it, or owe 5% simple interest.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="levers" class="band rule" style="background:var(--panel)">
+<div class="wrap">
+  <h2>Four levers contractors rarely use</h2>
+  <div class="grid4" id="leversG"></div>
+</div>
+</section>
+
+<section id="size" class="band rule">
+<div class="wrap">
+  <h2>The money is large, but the forgotten-deposit pool has never been measured</h2>
+  <div class="grid2" style="margin-top:10px">
+    <div>
+      <h3>Complaints against government buyers on MSME Samadhaan</h3>
+      <div class="key"><span><i style="background:var(--soft)"></i>Claimed</span><span><i style="background:var(--ink)"></i>Still pending</span><span>₹ crore</span></div>
+      <div class="bars" id="samB"></div>
+      <p class="note">Official live table, read 22 Dec 2026. The portal took filings from Oct 2017 to 15 Oct 2025. Published totals of the pending amount <b>disagree</b>: ₹19,835 cr (live table), ₹22,097 cr (Rajya Sabha), ₹22,363 cr (Lok Sabha) and ₹31,039 cr (Swarajya), because "pending" is defined differently. The new ODR portal had resolved only 17 cases in its first eight months.</p>
+    </div>
+    <div>
+      <h3>State contractor arrears: what associations claim and what governments say</h3>
+      <div class="key"><span><i style="background:var(--soft)"></i>Association claim</span><span><i style="background:var(--ink)"></i>Government figure</span><span>₹ crore</span></div>
+      <div class="bars" id="stB"></div>
+      <p class="note">The government figures cover different scopes: Maharashtra's ₹40,287 cr was admitted in the Assembly (its PWD minister cited ₹17,000 cr of PWD bills), and Telangana's ₹2,500 cr is Roads and Buildings only. Most of this is acknowledged bills waiting on an empty treasury. <b>Software cannot move it, and Arrevia should not promise to.</b></p>
+    </div>
+  </div>
+  <div class="split rule" style="margin-top:36px">
+    <div>
+      <h3>National estimates are big, falling and soft</h3>
+      <p>The widely quoted ₹10.7 lakh crore of late payments to MSMEs is a <b>2022 peak estimate</b> (GAME with Dun &amp; Bradstreet). Later reports from the same group put it at ₹8.27 lakh crore (2023) and ₹7.34 lakh crore (March 2024). It covers all buyers and the trend is down. Use it as context, never as a market size.</p>
+    </div>
+    <div>
+      <h3>Size it per contractor instead</h3>
+      <p>From the verified rules, a contractor with <b>₹10 crore of central works</b> on the books holds roughly <b>₹30 lakh to ₹1 crore</b> in guarantees, deposits and retention at any time. A single ₹2 crore CPWD job holds ₹10 lakh of guarantee and ₹5 lakh of deposit. This is arithmetic from the rules, not a measurement. Audit evidence exists only in pockets, for example one buildings wing holding ₹3.57 crore of deposits from 1996–97 to 2015–16.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="act" class="band rule">
+<div class="wrap">
+  <h2>Where Arrevia can act, and where it cannot</h2>
+  <div class="flow">
+    <div class="node" style="max-width:520px"><b>A rupee the contractor is owed</b><span class="muted small">First question: is it acknowledged and due under the contract?</span></div>
+    <div class="branch">
+      <div><div class="arrow">Disputed</div><div class="node"><b>Advocate route</b><span class="muted small">Flat or stage fee, billed by the advocate directly. Not Arrevia's work.</span></div></div>
+      <div><div class="arrow">Due, but a certificate, letter or date was missed</div><div class="node core"><b>Arrevia's core</b><span class="muted small">Close-out file with the clause cited, every certificate attached, and a deadline.</span></div></div>
+      <div><div class="arrow">Due, but the guarantee was never returned</div><div class="node"><b>Discharge request</b><span class="muted small">Plus a cost meter: commission, GST and locked margin, per year and to date.</span></div></div>
+      <div><div class="arrow">Due, but the treasury has no cash</div><div class="node"><b>Track and report only</b><span class="muted small">Reported honestly as blocked. Software cannot speed this up.</span></div></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="competition" class="band rule">
+<div class="wrap">
+  <h2>Nobody owns contract close-out, but a tracker alone is not a moat</h2>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>Player</th><th>What it does</th><th>Threat or ally</th><th>How solid</th></tr></thead>
+    <tbody id="compT"></tbody>
+  </table></div>
+  <p class="note">No Indian product was found that tracks, per contract, running bills, deposit cut per bill, guarantee validity and release, EMD refunds and the next missing document. The search was not exhaustive: read it as "no one visible", not "no one".</p>
+  <h3 style="margin-top:36px">What worked abroad</h3>
+  <div class="grid4" id="abroadG" style="margin-top:12px"></div>
+</div>
+</section>
+
+<section id="customer" class="band rule">
+<div class="wrap">
+  <h2>The sharpest customer is a mid-size works contractor with finished jobs</h2>
+  <div id="segG">
+    <div class="seg head"><span>Segment</span><span>Long-held money</span><span>Tracking today</span><span>Fit</span></div>
+  </div>
+  <p class="note">Favour finished contracts with central buyers or published templates (CPWD, Railways, NHAI-style EPC): their rules are written down and their treasuries generally pay, so a correct file can actually move money. Central PSUs matter less than Report 01 assumed: their dues on Samadhaan were ₹2,406 cr pending against ₹21,138 cr reported by February 2026.</p>
+</div>
+</section>
+
+<section id="pricing" class="band rule">
+<div class="wrap">
+  <h2>Price the paperwork, never the release</h2>
+  <div class="callout warn">
+    <h3>Research findings, not legal advice. An Indian advocate must confirm each point.</h3>
+    <ul>
+      <li><b>Prevention of Corruption Act, s.7A</b> punishes taking an undue advantage to influence a public servant "by exercise of personal influence", with 3 to 7 years in prison. A private agent charging a share of what a department releases is exactly the pattern it targets, even with no bribe paid.</li>
+      <li><b>Advocates Act, ss.29 and 33</b> reserve practising law before courts and "any authority" to advocates. Whether drafting demand letters counts is contested.</li>
+      <li><b>Bar Council Rule 20</b> bars advocates, not companies, from contingency fees. <b>ICAI rules</b> bar chartered accountants from fees based on a percentage of results, so CA partners get a flat referral fee.</li>
+    </ul>
+  </div>
+  <div class="tw" style="margin-top:28px"><table class="stack">
+    <thead><tr><th>Pricing option</th><th>Legal risk, to confirm</th><th>Fit</th><th>Decision</th></tr></thead>
+    <tbody id="priceT"></tbody>
+  </table></div>
+  <div class="grid2" style="margin-top:32px">
+    <div>
+      <h3>What contractors already accept</h3>
+      <p>GST refund consultants openly charge <b>1–3%</b> for routine refunds, <b>2–5%</b> for export refunds and <b>5–7% plus a stage fee</b> for wrongly denied credit, and some charge flat fees from ₹2,000. These are analogies, not proof. A GST refund comes from a tax system, not an officer's discretion, which is why its legal risk is lower.</p>
+    </div>
+    <div>
+      <h3>The four conduct rules</h3>
+      <p>Arrevia sells documentation, deadline tracking and file preparation only. Every letter goes from the contractor's own letterhead, signed by the contractor, with a record of who drafted what. Arrevia staff never meet or chase officers in person. Disputes go to panel advocates who bill the contractor directly.</p>
+    </div>
+  </div>
+  <h3 style="margin-top:36px">Channels</h3>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>Channel</th><th>Why it works</th><th>What to offer</th><th>Caution</th></tr></thead>
+    <tbody id="chanT"></tbody>
+  </table></div>
+</div>
+</section>
+
+<section id="digital" class="band rule">
+<div class="wrap">
+  <h2>Digitization is closing the easy part and leaving the hard part</h2>
+  <div class="split">
+    <div>
+      <h3>Shrinking</h3>
+      <ul>
+        <li>New central and GeM goods buying, where EMD and guarantees are electronic and short-dated.</li>
+        <li>Guarantee expiry tracking: NeSL electronic guarantees (38 banks, live since 2022) expose status through APIs on GeM, GePNIC and some state portals.</li>
+        <li>Central PSU invoices, which increasingly flow through TReDS.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Untouched, so this is where Arrevia lives</h3>
+      <ul>
+        <li>Works contracts in state and central departments, and older contracts.</li>
+        <li>Retention cut from running bills, cash or demand-draft deposits, paper guarantees.</li>
+        <li>The department's signature on a release. <b>No state was found with an online deposit-refund tracker.</b></li>
+      </ul>
+    </div>
+  </div>
+  <div class="tw" style="margin-top:28px"><table class="stack">
+    <thead><tr><th>Trend</th><th>What it changes</th><th>Effect on Arrevia</th><th>How solid</th></tr></thead>
+    <tbody id="digT"></tbody>
+  </table></div>
+</div>
+</section>
+
+<section id="risks" class="band rule">
+<div class="wrap">
+  <h2>Risks that software does not remove</h2>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>Risk</th><th>Why it is real</th><th>How to reduce it</th></tr></thead>
+    <tbody id="riskT"></tbody>
+  </table></div>
+</div>
+</section>
+
+<section id="v0" class="band rule" style="background:var(--panel)">
+<div class="wrap">
+  <h2>The refined v0: one finished contract, its whole close-out chain</h2>
+  <p class="lead" style="margin-bottom:22px">The Report 01 flow stays: upload, extract, calculate, report, letter. The language model only reads documents, and plain code does every calculation in exact decimals. What changes is the unit of the report.</p>
+  <div class="card">
+    <div class="top"><div><b>Work order EE/CD-II/2021/114</b><div class="muted small">Road resurfacing, CPWD Civil Division II · contract value ₹2,00,00,000 · GCC 2023 rule pack</div></div><div class="muted small" style="text-align:right">Sample contract for illustration,<br>not real data</div></div>
+    <div class="buckets">
+      <div><strong>₹0</strong><span>Due now</span></div>
+      <div><strong>₹0</strong><span>Due later</span></div>
+      <div class="hot"><strong>₹5,00,000</strong><span>Blocked by a missing document: final bill not passed</span></div>
+      <div><strong>₹2,00,000</strong><span>Guarantee to discharge, costing ₹5,900 a year</span></div>
+    </div>
+    <ul class="steps" id="stepsL"></ul>
+    <div class="next"><b>Next action, ready to sign:</b> a request to pass the final bill, citing the GCC 2023 final-bill clause and the 5% simple interest owed on undisputed items since 2 Sep 2023, with the completion certificate attached. A second letter asks for the ₹2,00,000 guarantee release, with a cover note to the bank.</div>
+  </div>
+  <h3 style="margin-top:36px">What changes from the Report 01 v0</h3>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>Area</th><th>Report 01 v0</th><th>Refined v0</th></tr></thead>
+    <tbody id="v0T"></tbody>
+  </table></div>
+  <p class="note">Every number in a demo is checked by hand against its source page before a contractor sees it. Vendor-reported OCR accuracy of about 87% on Indian-language text means roughly one word in eight can be wrong, and one wrong rupee figure ends the conversation.</p>
+</div>
+</section>
+
+<section id="questions" class="band rule">
+<div class="wrap">
+  <h2>Twelve questions for the next contractor conversations</h2>
+  <p class="muted" style="margin-bottom:18px">Ask about past events, not hypotheticals. Each answer changes something specific in the plan.</p>
+  <ol class="q" id="qL"></ol>
+  <h3 style="margin-top:40px">How to decide after 10 audits</h3>
+  <div class="dec" style="margin-top:12px">
+    <div><b>Build</b><span class="muted">3 or more had money past its due date that a document could unlock, and 2 or more agreed to a flat audit or file fee.</span></div>
+    <div><b>Narrow</b><span class="muted">Money found, but all of it blocked by the treasury or already being chased. Sell tracking and guarantee discharge only.</span></div>
+    <div><b>Rethink</b><span class="muted">Few sent documents. Collecting documents is the bottleneck: move it to the CA or association channel, or change segment.</span></div>
+  </div>
+</div>
+</section>
+
+<section id="sources" class="band rule">
+<div class="wrap">
+  <h2>Sources</h2>
+  <p class="muted small">How solid each figure is: <b>verified</b> means the primary text or official page was read directly; <b>official via secondary</b> means a government figure read through a reprint; <b>reported</b> means news, an industry body, a company or an association, unchecked; <b>unverified</b> means a single weak source or a conflict. One claim stays unverified throughout: a reported "MSMED (Amendment) Act 2026, section 15A" requiring central PSUs to settle small-supplier invoices through TReDS. Do not cite it until the gazette text is read.</p>
+  <div class="src" id="srcL"></div>
+</div>
+</section>
+
+<footer class="band rule">
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px">
+  <span><b style="color:var(--ink)">Arrevia</b> · Report 02 · 22 December 2026</span>
+  <span>Next: findings from the first contractor close-out audits</span>
+</div>
+</footer>
+
+<script>
+{
+const $=s=>document.getElementById(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const ba=[
+ ['Lead with deposits, retention and guarantees for works contractors','Confirmed. MSEs are exempt from EMD but not from performance security, and works holdings run for months to years','Keep, and track the final bill first'],
+ ['Retention is roughly 5–10% of each bill','Retention alone is 2.5–5%. The combined holding is 3–10%: about 7.5% for CPWD and 10% for Railways','Corrected'],
+ ['Charge a share of money released','A fee that depends on an officer releasing money resembles liaison work under PCA s.7A','Replaced with flat audit and per-file fees'],
+ ['Revenue share with CAs','ICAI rules bar CAs from percentage or results-based fees','Changed to a flat referral fee'],
+ ['MSMED complaint as a last resort','Weaker than assumed: government buyers did not respond in about 26,400 of about 28,500 cases','Kept as last resort, never the pitch'],
+ ['Works contractors in state PWD, CPWD, railways, municipal bodies','Mid-size Class II–IV firms with finished jobs. Do not lead with state running-bill arrears','Narrowed']
+];
+$('ba').innerHTML=ba.map(r=>`<div class="ba"><div><h4>Report 01 said</h4>${esc(r[0])}</div><div class="now"><h4>The evidence says</h4>${esc(r[1])}<div class="tag" style="margin-top:6px">${esc(r[2])}</div></div></div>`).join('');
+
+const rules=[
+ ['CPWD, GCC 2023','5% of tendered value','2.5%, cut from every running and final bill','Guarantee: 80% at the provisional completion certificate, the rest at the completion certificate. Deposit: 12 months after completion (6 for works up to ₹10 lakh, except roads) or when the final bill is passed, whichever is later','Verified'],
+ ['Indian Railways, GCC 2022','5%, within 21 days of acceptance','5%, recovered from running bills','Refund trigger in clause 16(2) could not be read','Refund rule unverified',1],
+ ['NHAI, EPC agreement','5%, valid to 60 days after the defect period','6% cut from each payment, capped at 5%','Retention: within 15 days of the completion certificate. Guarantee: within 60 days of the later of the maintenance or defect period. Defect period: 4 years','Verified'],
+ ['GeM goods and services','ePBG set by the buyer; MSEs not exempt by default','None','Payment due within 10 days of the acceptance certificate','10-day rule verified'],
+ ['Maharashtra PWD','Extra security for low bids','About 1–2%, half at agreement, half from bills','Extra security refunded within 30 days of the defect-period certificate','Unverified',1],
+ ['Karnataka, UP, Tamil Nadu, MES','Not found','Not found','Not found','Unknown',1]
+];
+$('rulesT').innerHTML=rules.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td><span class="conf${r[5]?' u':''}">${esc(r[4])}</span></td></tr>`).join('');
+
+const levers=[
+ ['Swap deposit for a guarantee','₹5 lakh blocks','CPWD lets an accumulated security deposit be swapped for a bank guarantee in blocks of at least ₹5 lakh; NHAI allows tranches of at least 1% of contract price. Cash comes back today; whether it pays depends on guarantee cost, which is computable.'],
+ ['Close unreturned guarantees','2–2.5% a year','Public-sector banks charge 2.0–2.5% a year plus 18% GST on performance guarantees. A ₹5 lakh guarantee costs ₹14,750 a year, about ₹88,500 over a six-year job plus a four-year defect period.'],
+ ['Beat the 3-year lapse','3 account years','Deposits unclaimed for three complete account years are moved into government accounts. They stay refundable, since "time bar will not operate" for security deposits, but need a separate, slower sanction.'],
+ ['Check the 3% window','Nov 2020 to Mar 2023','A finance ministry memo cut performance security to 3% for contracts in this window, and they could not be topped up later. Any central contract from then where more than 3% is still held is a checkable finding.']
+];
+$('leversG').innerHTML=levers.map(l=>`<div class="col lever"><h3>${esc(l[0])}</h3><strong>${esc(l[1])}</strong><p class="small">${esc(l[2])}</p></div>`).join('');
+
+const fmt=n=>n.toLocaleString('en-IN');
+const sam=[['State governments','13,111 cases',7258,2622],['Central PSUs','7,904 cases',5980,2000],['State PSUs','4,290 cases',3154,1536],['Central ministries, railways and other central bodies','7,492 cases',2546,868]];
+const smax=7258;
+$('samB').innerHTML=sam.map(r=>`<div class="bar"><div class="lab">${esc(r[0])}<small>${esc(r[1])}</small></div><div><div class="track" style="height:24px"><div class="fill" style="width:${r[2]/smax*100}%"></div><div class="fill p" style="width:${r[3]/smax*100}%"></div></div><div class="small" style="font-weight:700;margin-top:4px">${fmt(r[2])} claimed · ${fmt(r[3])} pending</div></div></div>`).join('');
+
+const st=[['Maharashtra','Apr 2026 claim; Assembly figure',96000,40287,'96,000 claimed · 40,287 admitted'],['Karnataka','Sep 2026 claim',38000,0,'38,000 claimed · settlement under consideration'],['Telangana','2025–26 claims; R&B only',18000,2500,'10,000–18,000 claimed · 2,500 (R&B)'],['Himachal Pradesh','claim; amount released',1500,500,'900–1,500 claimed · 500 released']];
+const tmax=96000;
+$('stB').innerHTML=st.map(r=>`<div class="bar"><div class="lab">${esc(r[0])}<small>${esc(r[1])}</small></div><div><div class="track" style="height:18px"><div class="fill" style="width:${Math.max(r[2]/tmax*100,.8)}%"></div></div><div class="track" style="height:18px;margin-top:3px"><div class="fill p" style="width:${r[3]?Math.max(r[3]/tmax*100,.8):0}%"></div></div><div class="small" style="font-weight:700;margin-top:4px">${esc(r[4])}</div></div></div>`).join('');
+
+const comp=[
+ ['TReDS platforms','Discount accepted invoices of large buyers and central PSUs. RXIL financed ₹1,21,105 cr in FY26','Ally: nothing for deposits, guarantees or state departments','Reported'],
+ ['MSME Samadhaan and ODR portal','Complaint and dispute channel for micro and small suppliers','Last-resort route; government buyers mostly ignore it','Verified'],
+ ['FundRaksha','Generic MSME debt recovery: notices, Samadhaan and ODR filings. No upfront fee, undisclosed success fee. Claims 1,000+ businesses','Closest direct competitor, but not built around contract close-out','Self-reported'],
+ ['Tender tools (TenderTiger, BidAssist)','Tender discovery for ₹2,400–21,240 a year','Channel or fast follower: they already reach the customer','Reported'],
+ ['EMD and guarantee trackers','Registers with expiry reminders (Digi Karya, QkrTenders, InfraLens template)','Proof that a reminder list is not a moat','Reported'],
+ ['Construction software (Powerplay, Onsite)','Site and project management for ₹36,000 to ₹1.2 lakh a year','Fast follower or integration partner; no deposit tracking seen','Reported'],
+ ['SME lenders (Mintifi, Progcap, CredFlow)','Credit against private receivables. Mintifi made ₹145 cr profit in FY25','Future partner: the money in Indian SME fintech is in lending','Reported'],
+ ['Liaison agents and fixers','Informal "speed money" for bill and deposit release','The real incumbent, and the one Arrevia must never resemble','Allegations only']
+];
+$('compT').innerHTML=comp.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><span class="conf">${esc(r[3])}</span></td></tr>`).join('');
+
+const abroad=[
+ ['Levelset, US','~$500M','Turned the under-used mechanics lien right into deadlines, documents and notices. Bought by Procore in 2021. The pattern to copy: make an existing right easy to use on time.'],
+ ['PRGX, US','~$164M revenue','Recovery audits paid on contingency (2019 revenue), sold for about $195M. Outcome pricing works where the recovered amount is provable.'],
+ ['Billd, Siteline, Procore Pay','Funded category','Retainage tracking, pay applications and early payment for subcontractors. Workflow first, then payments and finance.'],
+ ['UK and Queensland','£800M lost','Carillion\u2019s 2018 collapse left about £800M of retentions unrecovered; the UK proposed a ban in March 2026, status unconfirmed. Queensland holds retentions in trust from Oct 2025.']
+];
+$('abroadG').innerHTML=abroad.map(a=>`<div class="col lever"><h3>${esc(a[0])}</h3><strong>${esc(a[1])}</strong><p class="small">${esc(a[2])}</p></div>`).join('');
+
+const seg=[
+ ['Works contractors, roughly CPWD Class II–IV, with finished jobs','High: deposits, retention, guarantees, final bills','Weak: too small for a claims person',92,'Best first segment',1],
+ ['MSE subcontractors of large EPC firms on government projects','Medium','Weak',55,'Adjacent test (s.43B(h) binds private main contractors)'],
+ ['Large EPC contractors, Class I and above','Very high','Strong: in-house claims teams',40,'Later, as an enterprise sale'],
+ ['GeM goods suppliers','Low: 10-day payment rule, EMD exemption','Medium: tracked on the portal',22,'Weak'],
+ ['IT, services and facility contractors','Unknown','Unknown',0,'Unranked: no evidence found'],
+ ['Micro builders (10.27 lakh units, about ₹16 lakh output a year)','Low','None',8,'Not a target']
+];
+$('segG').insertAdjacentHTML('beforeend',seg.map(s=>`<div class="seg"><span class="name">${esc(s[0])}</span><span class="small">${esc(s[1])}</span><span class="small">${esc(s[2])}</span><div><div class="meter${s[5]?' best':''}"><i style="width:${s[3]}%"></i></div><div class="fitl">${esc(s[4])}</div></div></div>`).join(''));
+
+const risk=n=>`<div class="risk"><i class="${n>=1?'on':''}"></i><i class="${n>=2?'on':''}"></i><i class="${n>=3?'on':''}"></i><span>${['','Low','Medium','High'][n]}</span></div>`;
+const price=[
+ ['Flat close-out audit per contractor',1,'Good: proves value on day one','Lead with this'],
+ ['Flat fee per release file',1,'Good: priced per unit of work','Lead with this'],
+ ['Annual tracking fee',1,'Medium: small firms resist subscriptions','Add after the first recoveries'],
+ ['Success fee on documentation only (2–5% by analogy)',2,'High perceived value','Only after written legal sign-off'],
+ ['Share of money a department releases',3,'High','Do not use'],
+ ['Financing against deposits due, through a regulated lender',1,'Very high long term','Later, with a partner']
+];
+$('priceT').innerHTML=price.map(p=>`<tr><td>${esc(p[0])}</td><td>${risk(p[1])}</td><td>${esc(p[2])}</td><td><b>${esc(p[3])}</b></td></tr>`).join('');
+
+const chan=[
+ ['State contractors\u2019 associations','Already leading legal notices and strikes over dues','Free close-out audit for members, for anonymised totals they can use','Stay out of the political fight'],
+ ['CAs who keep contractor books','They hold the ledgers; Tally claims about 70% of the MSME market','Flat referral or tool fee','No percentage fees to CAs'],
+ ['Tender consultants','They already hold contractors\u2019 bid documents','Reseller or referral fee','Same no-liaison rules apply'],
+ ['Banks issuing guarantees','An unreturned guarantee ties up the contractor\u2019s limit and margin','"Expired guarantee closure" partnership','Untested; no bank found doing this'],
+ ['Public award data (CPPP, state portals)','Ministries must publish award details','Lead lists: who won which work, when its defect period ends','Fields and bulk access unverified']
+];
+$('chanT').innerHTML=chan.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
+
+const dig=[
+ ['NeSL electronic guarantees','Status, expiry and closure become structured data','Expiry tracking commoditises; the department\u2019s release signature does not. Build on the API with consent','Reported'],
+ ['Department e-BG mandates (DG Shipping 2025, customs 2026, Punjab 2023)','New guarantees are electronic there','Old paper guarantees remain the gap','Verified'],
+ ['GeM e-EMD, ePBG and 10-day payment','Goods buying tracked in the platform','Wrong first segment, though GeM said it "could not compel payment" from one PSU for over 6 months','Reported'],
+ ['State e-billing (AP CFMS, Telangana, Karnataka Khajane-II, KIIFB)','Some contractors can see bill status online','Login-gated; no deposit-refund tracker found','Reported'],
+ ['PFMS and SNA-SPARSH','Tighter government cash control','No contractor bill view; possibly longer waits on scheme-funded works (a hypothesis)','Mechanism verified'],
+ ['Account Aggregator','Consented bank and GST data','Only regulated lenders receive it: partner with one, or use uploads and Tally exports','Verified'],
+ ['Indian-language OCR','Sarvam Vision 2.1 reports 87.39% word accuracy','About 1 word in 8 still wrong: check every amount and date','Vendor claim'],
+ ['DPDP Rules 2025','Core duties apply from about May 2027','Contractors\u2019 bank statements and PAN are personal data: build consent and deletion in now','Verified']
+];
+$('digT').innerHTML=dig.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td><span class="conf">${esc(r[3])}</span></td></tr>`).join('');
+
+const risks=[
+ ['Officer discretion','Release needs a signature, and government buyers ignore most formal complaints','Make the request easy to approve: clause cited, every certificate attached, one page'],
+ ['State fiscal stress','Arrears grow with cash crunches and election spending','Lead with central and template buyers; report treasury-blocked money as blocked'],
+ ['"Liaison agent" perception','Contractors allege commission demands for releases','No in-person follow-up, contractor-signed letters, flat fees, public conduct rules'],
+ ['Reach of MSMED interest','Unsettled whether works contractors count as "suppliers" and whether withheld deposits earn MSMED interest','Show it as "may apply, confirm with a lawyer"; use contract interest (CPWD 5%) where written'],
+ ['Copycats','Trackers are cheap; tender tools and site apps already reach the customer','Win on per-buyer rule libraries, file quality and a record of money recovered'],
+ ['Document quality','Handwritten measurement books and regional-language scans','A human checks every number before a contractor sees it']
+];
+$('riskT').innerHTML=risks.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+
+const steps=[
+ ['d','Work completed','10 Mar 2023',''],
+ ['d','Provisional completion certificate','28 Mar 2023','₹8,00,000 of guarantee released'],
+ ['d','Final bill submitted','2 Jun 2023','Within 3 months of completion; claims after this are waived'],
+ ['d','Completion certificate','15 Jun 2023','Remaining ₹2,00,000 of guarantee due back'],
+ ['b','Final bill passed','Not passed, 3 years 6 months','Blocking. 5% simple interest on undisputed items since 2 Sep 2023',1],
+ ['d','Defect liability period ends','10 Mar 2024','12 months after completion'],
+ ['b','Security deposit ₹5,00,000','Held','Due on the later date, so blocked by the final bill',1],
+ ['o','Guarantee ₹2,00,000 discharged at the bank','No release letter from the department','Bank still charging ₹5,900 a year; discharge request ready',1]
+];
+$('stepsL').innerHTML=steps.map(s=>`<li><span class="mk ${s[0]}"></span><span class="s">${esc(s[1])}</span><span class="${s[4]?'blk':'x'}">${esc(s[2])}</span><span class="x">${esc(s[3])}</span></li>`).join('');
+
+const v0=[
+ ['Unit of the report','One row per held item','One row per contract, with its close-out chain'],
+ ['Release logic','A release date per item','Rule packs for CPWD GCC 2023, NHAI EPC and GFR defaults; store both dates and apply "whichever is later"'],
+ ['Totals','₹X pending, ₹Y overdue','Due now, due later, blocked by a named missing document, blocked by the treasury'],
+ ['Guarantees','Number, bank, amount, expiry','Plus a cost meter and a discharge request with a cover note to the bank'],
+ ['New checks','None','Claims checklist before the final bill, deposit-for-guarantee swap, 3-year lapse alert, 3% window check'],
+ ['Interest','Not specified','Contract interest where written (CPWD 5%); MSMED interest only as "may apply"'],
+ ['Release letter','For the founder to review','On the contractor\u2019s letterhead, for the contractor to sign; no Arrevia branding'],
+ ['Pricing question','"Would you pay X% of what gets released?"','"₹A for this audit, ₹B per release file?" Then: what do you pay consultants today?'],
+ ['Data handling','Local folder, gitignored','Plus a one-page consent note and delete on request, ready for DPDP duties'],
+ ['Still out of scope','Login, WhatsApp, ML, billing, cloud','Same, plus no Samadhaan filing, no running-bill arrears, no Tally, e-BG or Account Aggregator integration']
+];
+$('v0T').innerHTML=v0.map(r=>`<tr><td>${esc(r[0])}</td><td class="muted">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+
+const qs=[
+ ['For your last five finished jobs, when was the final bill submitted, and when was it passed?','If bills pass quickly, focus on guarantees instead'],
+ ['Which deposits or guarantees from jobs finished over two years ago are still with a department or bank? Can you show one?','If none, sell tracking and files only'],
+ ['When a release was delayed, what was the stated reason? Which certificate or signature was missing?','Shapes the file templates per buyer'],
+ ['Which buyers do you work for, and what share of your work is each?','Reorders which rule packs get built'],
+ ['Do you still pay commission on any guarantee for a finished job? How much margin is locked?','If yes, guarantee discharge may be the sharpest hook'],
+ ['Have you ever swapped a cash deposit for a bank guarantee? Why or why not?','If unknown, it is a quick win to show'],
+ ['Who chases releases today, and what does it cost you in money or time?','Sets the real price anchor'],
+ ['Would you pay a flat fee for an audit of all finished contracts? How much? And per release file?','Sets the flat-fee levels'],
+ ['Would you send a release letter on your own letterhead if it were prepared for you?','If not, the no-liaison model needs rethinking'],
+ ['Have you filed on Samadhaan or the ODR portal, or gone to court for a release? What happened?','Decides whether escalation belongs in the product'],
+ ['Where are your work orders, bills and guarantee papers kept? Could you send three this week?','If not, the CA or association must carry collection'],
+ ['Do you subcontract to large EPC firms on government projects? Are you paid within 45 days?','Opens a second segment if the pain is large']
+];
+$('qL').innerHTML=qs.map(q=>`<li><b>${esc(q[0])}</b><span>${esc(q[1])}</span></li>`).join('');
+
+const src=[
+ ['Release rules',[
+  ['GFR 2017, amended to 31.07.2024','https://iitk.ac.in/centralstores/data/GFR_2017_Amended_upto_31-07-2024.pdf'],
+  ['Gconnect: GFR Rule 171(i) amendment, OM of 29.12.2023','https://www.gconnect.in/news/amendment-general-financial-rules-2017-rule-171i-performance-security.html'],
+  ['DPE forwarding of DoE OM on performance security, 19.11.2020','https://dpe.gov.in/sites/default/files/DPE_OM_DTD_19_11_2020_DOE.pdf'],
+  ['PHDCCI: reduced performance security extended to March 2023','https://www.phdcci.in/wp-content/uploads/2022/01/Benefit-of-reduced-performance-security-extended-till-March-2023.pdf'],
+  ['DC-MSME revised FAQs (2022)','https://www.dcmsme.gov.in/NewFAQs01022022.pdf'],
+  ['CPWD General Conditions of Contract 2023','https://iitk.ac.in/iwd/file/2026/18-Civil-D2-2026-27/GCC-2023.pdf'],
+  ['NCR Railways tender, 2024','https://ncr.indianrailways.gov.in/uploads/files/1717655776521-NCRPS%206307_2024_merged.pdf'],
+  ['NHAI EPC Agreement','https://nhai.gov.in/nhai/sites/default/files/tender/OtherDocuments/7_EPC_Agreement.pdf'],
+  ['GeM MoU with EIL (10-day payment)','https://assets-bg.gem.gov.in/resources/pdf/MoU-with-EIL.pdf'],
+  ['wbxpress: defect liability period, West Bengal','https://wbxpress.com/duration-defect-liability-period-govt-works/'],
+  ['DPS/DAE accounts manual, Ch. 7 (lapsed deposits)','https://www.dpsdae.gov.in/pdf/chapters7.pdf'],
+  ['Central Bank of India credit charges','https://www.centralbank.bank.in/Credit'],
+  ['PNB credit-related service charges','https://pnb.bank.in/Credit-Related-Service-Charges.html']]],
+ ['Size of the problem',[
+  ['MSME Samadhaan, all-category amount report','https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_ReportAllPendingAmount.aspx'],
+  ['Dun & Bradstreet / GAME Delayed Payments Report (2022)','https://www.dnb.co.in/file/reports/Delayed-Payments-Report.pdf'],
+  ['KNN India: Delayed Payments Report 3.0','https://knnindia.co.in/news/newsdetails/msme/delayed-payments-to-msmes-decline-from-rs-10-lakh-cr-to-rs-7-lakh-cr-but-challenges-persist-game-fisme-report'],
+  ['KNN India: CPSE dues','https://knnindia.co.in/news/newsdetails/msme/delayed-payments-remain-a-big-challenge-for-msmes-mos-karandlaje'],
+  ['LiveLaw: logjam in MSME recovery','https://www.livelaw.in/articles/logjam-msme-recovery-mechanism-545113'],
+  ['FundRaksha MSME Delayed Payments Report 2026','https://www.fundraksha.com/reports/msme-delayed-payments-report-2026'],
+  ['Machinist: standing committee on MSME 2026–27','https://machinist.in/2026/03/parliamentary-committee-flags-delayed-payments-budget-allocation-issues-in-msme-ministrys-2026-27-spending-plan/'],
+  ['Free Press Journal: Maharashtra strike over ₹96,000 crore','https://www.freepressjournal.in/mumbai/maharashtra-contractors-strike-over-96000-crore-pending-dues-spreads-to-22-districts-development-projects-paralyzed'],
+  ['Menafn: Maharashtra admits ₹40,287 crore','https://menafn.com/1112121148/Unpaid-Contractor-Dues-Hit-%E2%82%B940287-Crore-In-Maharashtra-Admits-State-Govt-In-Assembly-Which-Dept-Tops-Tally-List'],
+  ['Telangana Today: Karnataka contractors seek ₹38,000 crore','https://telanganatoday.com/karnataka-contractors-seek-release-of-rs-38000-crore-pending-bills'],
+  ['UNI: Telangana R&B minister on dues','https://www.uniindia.com/t-gana-govt-clearing-contractors-dues-in-phases-says-komatireddy/south/news/3878749.html'],
+  ['ThePrint: Himachal releases ₹500 crore','https://theprint.in/india/himachal-govt-releases-rs-500-crore-to-clear-contractors-pending-payments/2880800/'],
+  ['The Core: EPC contractors and government bills','https://www.thecore.in/opinion/the-plinth/government-bills-epc-contractors-lt-ncc-limited-865850'],
+  ['CAG: UP road works contract management (2017)','https://cag.gov.in/uploads/download_audit_report/2017/Chapter_9_advances,_Recoveries_And_Payments_of_Report_No.4_of_2017_-_Contract_Management_in_Road_Works_Government_of_Uttar_Pradesh.pdf']]],
+ ['Competitors and analogues',[
+  ['transclew: reported section 15A (unverified)','https://transclew.com/news/msme-payment-law-treds-psu-invoices-disputes-wait/'],
+  ['RXIL FY26 release','https://www.rxil.in/?p=14467'],
+  ['Inc42: Mintifi FY25 results','https://inc42.com/buzz/mintifis-fy25-profit-surges-56-to-inr-145-cr'],
+  ['BidAssist pricing','https://bidassist.com/pricing'],
+  ['InfraLens bank guarantee tracker','https://infralens.in/pmc/billing/bank-guarantee-tracker'],
+  ['Procore: acquisition of Levelset','https://www.procore.com/press/procore-completes-acquisition-of-levelset-to-simplify-lien-management-workflows-for-construction'],
+  ['PRGX 10-K 2019','https://www.sec.gov/Archives/edgar/data/1007330/000100733020000003/a201910kprgx.htm'],
+  ['Gowling WLG: UK proposes ban on retentions','https://gowlingwlg.com/insights-resources/articles/2026/uk-government-proposes-ban-on-retention-payments-in-construction-contracts'],
+  ['Queensland HPW: trust account framework','https://www.hpw.qld.gov.au/news-publications/legislation/building/trust-account-framework']]],
+ ['Customer, legal pricing and channels',[
+  ['Nexizo: CPWD Enlistment Rules 2026','https://nexizo.ai/blogs/cpwd-enlistment-rules-eligibility-tendering-limits-and-renewal-process'],
+  ['MoSPI press note, Construction 2025','https://www.mospi.gov.in/uploads/latestReleases/latest_release_1775816248049_f3797406-4234-4e26-8810-99bdcfd0aa6d_Press_Note_Construction_2025_English.pdf'],
+  ['India Code: Prevention of Corruption Act','https://www.indiacode.nic.in/bitstream/123456789/1558/1/A1988-49.pdf'],
+  ['India Code: Advocates Act','https://indiacode.nic.in/bitstream/123456789/1631/4/A1961-25.pdf'],
+  ['Bar & Bench: non-advocates practising law','https://www.barandbench.com/columns/article-220-non-advocates-practising-law'],
+  ['ICAI Code of Ethics 2020, Vol. 2','https://www.icai.org/resource/60018code-of-ethics-2020vol2.pdf'],
+  ['Vertax Partners: fees','https://www.vertaxpartners.com/fees'],
+  ['Patron Accounting: GST refund service','https://www.patronaccounting.com/gst-refund-service-exports']]],
+ ['Digitization and risks',[
+  ['Mondaq: NeSL e-BG and Entity Locker','https://www.mondaq.com/india/financial-services/1787030/digital-transformation-of-bank-guarantees-nesls-integration-of-electronic-bank-guarantees-with-entity-locker'],
+  ['DG Shipping Office Order 134 of 2025','https://betadgs.dgshipping.gov.in/download/1764045242_692531ba86f21_office-order-134-of-2025-001.pdf'],
+  ['Swarajya: beyond the GeM portal','https://swarajyamag.com/economy/beyond-gem-portal-why-msmes-are-still-waiting-for-their-money-from-government-buyers'],
+  ['DoE OM 10.06.2025 on SNA-SPARSH','https://doe.gov.in/files/circulars_document/OM_dated_10062025_to_all_secys.pdf'],
+  ['RBI Master Direction: Account Aggregator','https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12936'],
+  ['Sarvam Vision 2.1','https://www.sarvam.ai/blogs/sarvam-vision-2-1'],
+  ['PIB: DPDP Rules 2025','https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf']]]
+];
+$('srcL').innerHTML=src.map(g=>`<h3>${esc(g[0])}</h3><ul>${g[1].map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('')}</ul>`).join('');
+
+// Hero chart: money held after completion on a ₹2 crore CPWD job
+const svg=$('chart');
+const NS='http://www.w3.org/2000/svg';
+const late=[[0,15],[1,7],[3,5],[30,0],[36,0]];
+const ontime=[[0,15],[1,7],[3,5],[12,0],[36,0]];
+const steps2=(pts,X,Y)=>{let d=`M${X(pts[0][0])},${Y(pts[0][1])}`;for(let i=1;i<pts.length;i++){d+=`H${X(pts[i][0])}V${Y(pts[i][1])}`}return d};
+const draw=()=>{
+  const w=svg.clientWidth,h=svg.clientHeight;if(!w||!h)return;
+  const narrow=w<560;
+  const m={l:narrow?44:64,r:12,t:narrow?66:56,b:40};
+  const X=t=>m.l+t/36*(w-m.l-m.r), Y=v=>m.t+(1-v/16)*(h-m.t-m.b);
+  let s='';
+  [0,5,10,15].forEach(v=>{s+=`<line class="ax" x1="${m.l}" x2="${w-m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text class="axt" x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${narrow?'₹'+v+'L':'₹'+v+' lakh'}</text>`});
+  [0,6,12,18,24,30,36].forEach(t=>{if(narrow&&t%12&&t!==30)return;s+=`<text class="axt" x="${X(t)}" y="${h-m.b+20}" text-anchor="middle">${t}</text>`});
+  s+=`<text class="axt" x="${w-m.r}" y="${h-4}" text-anchor="end">months after completion</text>`;
+  s+=`<rect class="gap" x="${X(12)}" y="${Y(5)}" width="${X(30)-X(12)}" height="${Y(0)-Y(5)}"/>`;
+  const gx=(X(12)+X(30))/2;
+  if(X(30)-X(12)>150){s+=`<text class="gapt" x="${gx}" y="${Y(2.5)-3}" text-anchor="middle">₹5 lakh deposit</text><text class="gapt" x="${gx}" y="${Y(2.5)+15}" text-anchor="middle">held 18 extra months</text>`}
+  else{s+=`<text class="gapt" x="${gx}" y="${Y(2.5)+5}" text-anchor="middle">+18 months</text>`}
+  s+=`<path class="ontime" d="${steps2(ontime,X,Y)}"/><path class="late" d="${steps2(late,X,Y)}"/>`;
+  const ev=[[1,narrow?'Guarantee back':'Guarantee back: 80%, then 20%','start',0],[12,narrow?'Defect period ends':'Defect period ends: deposit due if final bill is passed','start',1],[30,'Final bill passed','end',0]];
+  ev.forEach(e=>{const x=X(e[0]),y=e[3]?m.t-12:m.t-34;s+=`<line class="ev" x1="${x}" x2="${x}" y1="${m.t-4}" y2="${Y(0)}"/><text class="evt" x="${e[2]==='end'?x:x}" y="${y}" text-anchor="${e[2]}">${e[1]}</text>`});
+  [[1,7],[3,5],[12,0],[30,0]].forEach(p=>{s+=`<circle class="dot" cx="${X(p[0])}" cy="${Y(p[1])}" r="3.5"/>`});
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  svg.innerHTML=s;
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
+</body>
+</html>

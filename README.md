@@ -13,6 +13,20 @@
 
 ---
 
+## Latest research
+
+> **Where the idea stands (22 December 2026).** After research into the release rules, the size of the problem, competitors, legal pricing and digitization, Arrevia is being refined into a **close-out tool for government works contractors**. For every finished contract it shows what is still held back, the date it falls due and the one document or signature in the way, then prepares the release request for the contractor to sign. It charges flat fees, never a share of what a department releases.
+
+| Report | Open |
+|---|---|
+| **Refined idea**, designed page (Report 02) | [Open the page](https://kartikeyajay2006.github.io/Arrevia/reports/arrevia-refined-idea.html) · [View on Claude](https://claude.ai/artifact/5S34GcxbnSr8t3foRVXnhy) |
+| **Idea refinement research**, full text with sources (Report 02) | [reports/02-idea-refinement-research.md](reports/02-idea-refinement-research.md) |
+| **Idea review and v0 plan** (Report 01) | [reports/01-idea-review-and-v0-plan.md](reports/01-idea-review-and-v0-plan.md) |
+
+All reports are indexed in [reports/](reports/README.md). The research notes behind Report 02 are in [research_notes/02-idea-refinement](research_notes/02-idea-refinement/).
+
+---
+
 ## 01. Overview
 
 Arrevia is an intelligent financial recovery platform designed to help government contractors, suppliers and businesses identify, verify and recover capital locked across public procurement contracts.
